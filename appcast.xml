@@ -3,38 +3,38 @@
     <channel>
         <title>Vokomi</title>
         <item>
+            <title>2.3.2</title>
+            <pubDate>Sun, 20 Sep 2026 19:59:01 +0000</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi-2.3.2.zip" length="74666833" type="application/octet-stream" sparkle:edSignature="kX/x5k8LTKv8a30uHjAOgGAkoekNbedIIUL4UAkq81893wKGvpGARaDvGFvjdqsdz8G+wJ1nY/P0rEy/bx/aDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi14-13.delta" sparkle:deltaFrom="13" length="1224730" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5BEq69/n8UJQrmQb38q0KH3J9eb6RuRaT2Pwn5y/Afgnq0WbCEojeQXSZL4FGuT7oV1yNdfhenmeT5jxUK3vDw=="/>
+                <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi14-12.delta" sparkle:deltaFrom="12" length="3749042" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="G2HEwEsfTD/yqd0alfqQDkNYo/OAzzT859gHbyfMKTb0V95EC/5/vvbJDbF0cWgsSesS2azoFEj0VShQnygpCA=="/>
+                <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi14-11.delta" sparkle:deltaFrom="11" length="3749006" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Qf69buWpU3dgrY3bLyMItzBU5T+A1VHp88laadFuGfevl2u3jB9aAhTW1I1sklSI7ueWS69mIubn8+K6LJ/RAA=="/>
+                <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi14-10.delta" sparkle:deltaFrom="10" length="3895634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lqCJVK38gZG4B6qp0LwClARCzp8krAWolq+P3gLbngS55Q+KrZjOZQgh5jLl005SUawSUJ4yneMYLetX36yyCg=="/>
+                <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi14-9.delta" sparkle:deltaFrom="9" length="4059954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PLQn1+vRoa7gGf85jrZ41qcgatJKpl20Za/OuDQiBXlIoNnarxnhRgQDE43NAFUV/Rs/oiSfUqtcKXAUHFKNBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.3.1</title>
-            <pubDate>Sat, 19 Sep 2026 21:07:39 +0000</pubDate>
+            <pubDate>Sun, 20 Sep 2026 19:59:00 +0000</pubDate>
             <sparkle:version>13</sparkle:version>
             <sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi-2.3.1.zip" length="74665204" type="application/octet-stream" sparkle:edSignature="9WeFrbGMn8cXLUJ9/hXiaJ2282P6a2BBmwp/P3QVSvcR+QNqqNj1QB6oo9jnZBjbkdX2gdEjeX/ncJcNSF5BDA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi13-12.delta" sparkle:deltaFrom="12" length="3685842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eRfpIxJgfLmidjSKZgElNpljI9Ac6h61+rqtBNnv8mVLzxCQPdsHRQArFkNhfbdCZ8vCALQM8ejVijeK148SDA=="/>
-                <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi13-11.delta" sparkle:deltaFrom="11" length="3708082" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="n3UatyFN40pGgtc+8R+FLNL3Gv4/C216Lt095A/qqr86/cYLjyZoiOMLiZIHlV579XFMUHxOZ/u9yWy0kw34DA=="/>
-                <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi13-10.delta" sparkle:deltaFrom="10" length="3913658" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rIP3fmwXTeq7m9rC/kVcMktZsAiM8/ZkYlu2/b9VCQ3UOREyIX6bSXQTaE/HAbJFdPVJWtdhpaxEgD/pVhhIBQ=="/>
-                <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi13-9.delta" sparkle:deltaFrom="9" length="4026526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cx8GNwwSLsWc907XEj1hhdgH8tjK5Zp0+mYwZ43VLDbfcZ3IsXpR/P/q5lTocMgRJ6oPQcfKTZhWU8DiiWBnCg=="/>
-                <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi13-8.delta" sparkle:deltaFrom="8" length="4108918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pPp8oQPn8nm8v4K0nCHiqR+u6w6HG6GeU6ouk7nMqvAK9Q7r8LsjZj/PchE3FU3wFqzH1cQI5OB/5iyTns+DAg=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>2.3.0</title>
-            <pubDate>Sat, 19 Sep 2026 21:07:37 +0000</pubDate>
+            <pubDate>Sun, 20 Sep 2026 19:59:00 +0000</pubDate>
             <sparkle:version>12</sparkle:version>
             <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi-2.3.0.zip" length="73240392" type="application/octet-stream" sparkle:edSignature="cc9lHRzJL37tIS3s0ljjh0dsSKcCeIo6ybgb+/kQEs0HPHXEqdumQu260KjrJeQMVWk2Z5byyBmJxciJxV0XCg=="/>
-        </item>
-        <item>
-            <title>2.2.8</title>
-            <pubDate>Sat, 19 Sep 2026 21:07:36 +0000</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>2.2.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/raphaelnew/vokomi-releases/releases/download/downloads/Vokomi-2.2.8.zip" length="73233170" type="application/octet-stream" sparkle:edSignature="KP9EFJK6efANxgj5RyhdZNjJq1argarcuAyUiCVwEm72/e1OmSJdBvEb7cNVmY8+xxq6Us0wbpa+frzqd6SYDQ=="/>
         </item>
     </channel>
 </rss>
